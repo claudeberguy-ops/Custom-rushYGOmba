@@ -36,6 +36,12 @@
         "masterRules": [ 3, 4, 5 ]
     },
     {
+        "name": "Centur-Ion",
+        "deck": "Centur-Ion",
+        "difficulty": 2,
+        "masterRules": [ 7 ]
+    },
+    {
         "name": "Chain Burn",
         "deck": "ChainBurn",
         "difficulty": 0,
