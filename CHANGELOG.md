@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.1.1 — 2026-12-17
+
+### Added
+
+- **Berg/Windwitch/** — new card screenshot `Captura de tela 2026-12-17 153226.png` for the Windwitch Rush Custom deck, synced from the EDOPro Google Drive folder. As a binary file, it is uploaded through GitHub's web interface (the GitHub connector only accepts UTF-8 text).
+
 ## v1.1.0 — 2026-12-17
 
 First sync from the EDOPro Google Drive folder: the repository now mirrors the Drive structure (`Updates/`, `Berg/`, `Dreyson/`). `ProjectIgnis.rar` (203 MB) itself was not synced because it exceeds GitHub's file-size limit, but its `expansions/` content was extracted once and merged with the loose Drive files. Binary files (`.cdb` databases and `.png` card images/screenshots) were uploaded through GitHub's web interface, since the GitHub connector only accepts UTF-8 text.
