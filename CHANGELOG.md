@@ -6,17 +6,17 @@ Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump t
 
 ## v1.1.0 — 2026-12-17
 
-First sync from the EDOPro Google Drive folder: the repository now mirrors the Drive structure (`Updates/`, `Berg/`, `Dreyson/`). `ProjectIgnis.rar` (203 MB) itself was not synced because it exceeds GitHub's file-size limit, but its `expansions/` content was extracted once and merged with the loose Drive files. Note: binary files (`.cdb` databases and `.png`/`.jpg` card images/screenshots) could not be uploaded through the current GitHub connector, which only accepts UTF-8 text — they remain in the Drive folder and are listed as pending; decks (`.ydk`), scripts (`.lua`) and effect texts (`.txt`) were synced.
+First sync from the EDOPro Google Drive folder: the repository now mirrors the Drive structure (`Updates/`, `Berg/`, `Dreyson/`). `ProjectIgnis.rar` (203 MB) itself was not synced because it exceeds GitHub's file-size limit, but its `expansions/` content was extracted once and merged with the loose Drive files. Binary files (`.cdb` databases and `.png` card images/screenshots) were uploaded through GitHub's web interface, since the GitHub connector only accepts UTF-8 text.
 
 ### Added
 
-- **Deck Altergeist Rush Custom** (`Updates/deck/Altergeist Rush Custom.ydk`) — new deck, with 25 card scripts (codes 198674001–198674025) in `Updates/expansions/script/`; its `.cdb` and 25 card images are pending binaries (see note above).
-- **Deck Darklord Rush Custom** (`Updates/deck/Darklord Rush Custom.ydk`) — new deck, with 15 card scripts (codes 198673001–198673015); its `.cdb` and 15 card images are pending binaries.
-- **Deck Windwitch Rush Custom** (`Updates/deck/Windwitch Rush Custom.ydk`) — new deck, with 9 card scripts (codes 198675001–198675009); its `.cdb` and 9 card images are pending binaries.
+- **Deck Altergeist Rush Custom** (`Updates/deck/Altergeist Rush Custom.ydk`) — new deck, with `Updates/expansions/altergeist-custom-rush.cdb`, 25 card scripts (codes 198674001–198674025) in `Updates/expansions/script/` and 25 card images in `Updates/expansions/pics/`.
+- **Deck Darklord Rush Custom** (`Updates/deck/Darklord Rush Custom.ydk`) — new deck, with `Updates/expansions/darklord-custom-rush.cdb`, 15 card scripts (codes 198673001–198673015) and 15 card images.
+- **Deck Windwitch Rush Custom** (`Updates/deck/Windwitch Rush Custom.ydk`) — new deck, with `Updates/expansions/windwitch-custom-rush.cdb`, 9 card scripts (codes 198675001–198675009) and 9 card images.
 - **Shared scripts** — `altergeist_custom_rush.lua`, `darklord_custom_rush.lua`, `windwitch_custom_rush.lua` and `rush_custom_card_helpers.lua` in `Updates/expansions/script/`.
-- **Berg/Altergeist/** — effect text (25 card screenshots pending as binaries) and `Altergeist - efeitos DuelingBook.txt` (exported from the Google Doc of the same name).
-- **Berg/Windwitch/** — effect text (9 card screenshots pending as binaries) and `Windwitch - efeitos EDOPro.txt` (exported from the Google Doc of the same name).
-- **Expansions recovered from ProjectIgnis.rar (one-time merge)** — Centur-Ion (codes 198670001–198670017), Noble Knight (198671001–198671019) and Vendread (198672001–198672020) custom Rush scripts in `Updates/expansions/script/` (`noble_custom_rush.lua`, `vendread_custom_rush.lua` included), merged with the loose files. Their `.cdb` databases and card images are among the pending binaries noted above.
+- **Berg/Altergeist/** — 25 card screenshots and `Altergeist - efeitos DuelingBook.txt` (exported from the Google Doc of the same name).
+- **Berg/Windwitch/** — 9 card screenshots and `Windwitch - efeitos EDOPro.txt` (exported from the Google Doc of the same name).
+- **Expansions recovered from ProjectIgnis.rar (one-time merge)** — Centur-Ion (codes 198670001–198670017), Noble Knight (198671001–198671019) and Vendread (198672001–198672020) custom Rush scripts in `Updates/expansions/script/` (`noble_custom_rush.lua`, `vendread_custom_rush.lua` included), merged with the loose files. Their `.cdb` databases and card images exist only inside `ProjectIgnis.rar` and are still pending.
 - **Dreyson/** — folder exists in Drive but is currently empty, so nothing was synced from it yet.
 
 ## v1.0.1 — 2026-12-10
