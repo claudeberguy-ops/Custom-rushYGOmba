@@ -4,6 +4,13 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.2.0 — 2026-12-20
+
+### Added
+
+- **Deck Yang Zing (material novo)** — `Berg/Yang Zing/Yang Zing - efeitos para EDOPro.txt` (exported from the Google Doc of the same name, 15 card references) synced from the EDOPro Google Drive folder. The 15 card images (`.jpg`) in `Berg/Yang Zing/` are binary files and are pending upload through GitHub's web interface (the GitHub connector only accepts UTF-8 text); they are not in the repository yet. No `.ydk`, `.cdb` or scripts for Yang Zing were in Drive in this sync.
+- **Berg/Windwitch - OK/** — the Windwitch folder was renamed in Drive from `Berg/Windwitch/` to `Berg/Windwitch - OK/`; `Windwitch - efeitos EDOPro.txt` was synced under the new path. The old `Berg/Windwitch/` folder was kept in the repository (nothing deleted), and its 10 screenshots (`.png`) under the new folder name are likewise pending web upload.
+
 ## v1.1.1 — 2026-12-17
 
 ### Added
