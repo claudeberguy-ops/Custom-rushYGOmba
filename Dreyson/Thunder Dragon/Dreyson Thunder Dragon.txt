@@ -1,0 +1,247 @@
+﻿Thunder Dragonlord
+
+
+
+Monster / Lengend / Effect / Thunder / Light
+
+ATK 3000 DEF 2000
+
+Level 9
+
+
+
+You can Normal Summon this card tributing 1 Level 6 or 7 "Thunder Dragon" monster.
+
+\[REQUIREMENT]
+
+Send the top card of your Deck to the GY.
+
+\[EFFECT]
+
+This turn, this card cannot be destroyed by Trap effects.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragonroar
+
+
+
+Monster / Effect / Thunder / Dark
+
+ATK 2400 DEF 0
+
+Level 7
+
+
+
+\[REQUIREMENT]
+
+Send 1 card from your hand to the GY.
+
+\[EFFECT]
+
+You can Special Summon 1 "Thunder Dragon" monster from your GY in Defense Position, but return it to the hand during the end this turn.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragonhawk
+
+
+
+Monster / Effect / Thunder / Light
+
+ATK 1800 DEF 2200
+
+Level 6
+
+
+
+\[REQUIREMENT]
+
+None.
+
+\[EFFECT]
+
+You can shuffle any number of "Thunder Dragon" cards from your hand into the Deck. Then, draw the same number of cards.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragon
+
+
+
+Monster / Effect / Thunder / Light
+
+ATK 1500 DEF 1500
+
+Level 4
+
+
+
+\[REQUIREMENT]
+
+During your Main Phase that you Normal or Special Summoned this card.
+
+\[EFFECT]
+
+Excavate the top 4 cards of your Deck. You can add 1 excavated "Thunder Dragon" to your hand. Shuffle the other cards into the Deck.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragondark
+
+
+
+Monster / Effect / Thunder / Dark
+
+ATK 1500 DEF 1500
+
+Level 4
+
+
+
+\[REQUIREMENT]
+
+During your Main Phase that you Normal or Special Summoned this card.
+
+\[EFFECT]
+
+Excavate the top 4 cards of your Deck. You can add 1 excavated "Thunder Dragondark" to your hand. Shuffle the other cards into the Deck.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragonmatrix
+
+
+
+Monster / Effect / Thunder / Light
+
+ATK 500 DEF 1500
+
+Level 1
+
+
+
+\[REQUIREMENT]
+
+Send the top 3 cards of your Deck to the GY.
+
+\[EFFECT]
+
+You can add "Thunder Dragon Fusion" among the cards sent to your hand.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragon Titan
+
+
+
+Monster / Fusion / Effect / Thunder / Light
+
+ATK 3200 DEF 3200
+
+Level 10
+
+
+
+3 "Thunder Dragon" monsters
+
+\[REQUIREMENT]
+
+During your Main Phase that a "Thunder Dragon" monster effect was activated.
+
+\[EFFECT]
+
+Destroy 1 card your opponent control.
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragon Colossus
+
+
+
+"Thunder Dragondark" + "Thunder Dragondark"
+
+Monster / Fusion / Effect / Thunder / Dark
+
+ATK 2600 DEF 2400
+
+Level 8
+
+
+
+\[REQUIREMENT]
+
+None.
+
+\[CONTINUOUS EFFECT]
+
+Cards cannot be added from the Main Deck to hand except by drawing them.
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Twin-Headed Thunder Dragon
+
+
+
+Monster / Fusion / Thunder / Light
+
+ATK 2800 DEF 2100
+
+Level 7
+
+
+
+"Thunder Dragon" + "Thunder Dragon"
+
+
+
+\-------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Thunder Dragon Fusion
+
+
+
+Spell / Normal
+
+
+
+\[REQUIREMENT]
+
+None.
+
+\[EFFECT]
+
+Fusion Summon 1 "Thunder Dragon" Fusion Monster from your Extra Deck, by shuffling the Fusion Materials listed on it into the Deck, from among your cards on the field and/or in your GY.
