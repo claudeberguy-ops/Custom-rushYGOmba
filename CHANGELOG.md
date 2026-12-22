@@ -4,6 +4,13 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.4.1 — 2026-12-22
+
+### Changed
+
+- **Dreyson/** — removed the `Thunder Dragon` subfolder at the owner's request: `Dreyson Thunder Dragon.txt` now sits directly in `Dreyson/` (`Dreyson/Dreyson Thunder Dragon.txt`), content unchanged.
+- **Berg/Altergeist/** — 8 screenshot images (`.png`) were removed earlier today under the owner's new rule that `Dreyson/` and `Berg/` sync `.txt` files only (no images); the owner then stopped further deletions, so 26 images remain in `Berg/` (17 in `Berg/Altergeist/`, 9 in `Berg/Windwitch/`).
+
 ## v1.4.0 — 2026-12-22
 
 ### Added
