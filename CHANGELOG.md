@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.4.3 — 2026-12-22
+
+### Changed
+
+- **Dreyson/ and Berg/ recreated, `.txt` only** — after the owner deleted both folders from the repository, they were recreated mirroring the current Drive hierarchy (deck subfolders included), syncing `.txt` files only (Google Docs exported as `.txt` with the same name); no images or other binaries from `Dreyson/`/`Berg/` were uploaded. Files: `Dreyson/Thunder Dragon - OK/Dreyson Thunder Dragon.txt`, `Berg/Altergeist - /Altergeist - efeitos DuelingBook.txt`, `Berg/Windwitch - OK/Windwitch - efeitos EDOPro.txt` and `Berg/Yang Zing/Yang Zing - efeitos para EDOPro.txt`. Folder names follow Drive exactly (`Thunder Dragon - OK` and `Altergeist - ` were renamed in Drive today). `Dreyson/Gouki/` exists in Drive but is empty, so nothing was synced from it yet. `Updates/` had no changes in this sync.
+
 ## v1.4.2 — 2026-12-22
 
 ### Changed

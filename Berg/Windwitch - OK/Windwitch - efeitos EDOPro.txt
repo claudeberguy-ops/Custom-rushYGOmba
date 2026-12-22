@@ -1,0 +1,120 @@
+Windwitch - Blizzard Bell
+WIND
+Level 5
+[ Spellcaster／Tuner／Effect ]
+ATK 1800
+DEF 1800
+
+If you control no monsters, you can Normal Summon this card without Tributing.
+[REQUIREMENT]
+During your Main Phase that you Normal Summoned this card, when you control a "Windwitch" monster.
+[EFFECT]
+Send this card face-up you control to the GY. Then, inflict 500 damage to your opponent.
+
+------------------------------------------------------------
+
+Windwitch - Crystal Bell
+WIND
+Level 8
+[ Spellcaster／Fusion／Effect ]
+ATK 2800
+DEF 2400
+
+Windwitch - Winter Bell" + 1 "Windwitch monster
+[REQUIREMENT]
+During your Main Phase that you Special Summoned this card.
+[EFFECT]
+Special Summon 1 "Windwitch - Winter Bell" and 1 Level 4 or lower "Windwitch" monster from your GY.
+
+------------------------------------------------------------
+
+Windwitch - Diamond Bell
+WIND
+Level 8
+[ Spellcaster／Synchro／Effect ]
+ATK 2800
+DEF 2400
+
+1 Tuner + 1+ non-Tuner WIND monsters
+[REQUIREMENT]
+During your Main Phase that you Synchro Summoned this card.
+[EFFECT]
+Choice 1 "Windwitch" monster in your GY; inflict damage to your opponent equal to half its ATK.
+
+------------------------------------------------------------
+
+Windwitch - Freeze Bell
+WIND
+Level 3
+[ Spellcaster／Effect ]
+ATK 1200
+DEF 1200
+
+[REQUIREMENT]
+During your Main Phase that you Normal or Special Summoned this card.
+[EFFECT]
+Increase this card's Level by 1.
+
+------------------------------------------------------------
+
+Windwitch - Glass Bell
+WIND
+Level 4
+[ Spellcaster／Tuner／Effect ]
+ATK 1500
+DEF 1500
+
+[REQUIREMENT]
+During your Main Phase that you Normal or Special Summoned this card.
+[EFFECT]
+Excavate the top 3 cards of your Deck. You can add 1 excavated "Windwitch" non-Tuner monster to your hand. Shuffle the other cards into the Deck.
+
+------------------------------------------------------------
+
+Windwitch - Ice Bell
+WIND
+Level 3
+[ Spellcaster／Effect ]
+ATK 1000
+DEF 1000
+
+[REQUIREMENT]
+During your Main Phase that you Normal or Special Summoned this card.
+[EFFECT]
+Inflict 500 damage to your opponent. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except Level 5 or higher WIND monsters.
+
+------------------------------------------------------------
+
+Windwitch - Snow Bell
+WIND
+Level 1
+[ Spellcaster／Tuner／Normal ]
+ATK 100
+DEF 100
+
+A gentle witch whose icy bell chimes through the winter wind, bringing snow and magic wherever she goes
+
+------------------------------------------------------------
+
+Windwitch - Winter Bell
+WIND
+Level 7
+[ Spellcaster／Synchro／Effect ]
+ATK 2400
+DEF 2000
+
+1 Tuner + 1+ non-Tuner WIND monsters
+[REQUIREMENT]
+During your Main Phase that you Special Summoned this card.
+[EFFECT]
+Choice 1 "Windwitch" monster in your GY, inflict damage to your opponent equal to that target's Level x 200.
+
+------------------------------------------------------------
+
+Windwitch Chimes
+[ Spell Card ]
+
+[REQUIREMENT]
+None.
+[EFFECT]
+Choice 1 "Windwitch" monster you control and Special Summon 1 "Windwitch" monster with a different name from your GY in Defense Position. You cannot Special Summon monsters the turn you activate this card, except WIND monsters.
