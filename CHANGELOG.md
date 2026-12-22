@@ -4,6 +4,13 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.4.0 — 2026-12-22
+
+### Added
+
+- **Dreyson/Thunder Dragon/** — one-time upload of the `Dreyson/` and `Berg/` folders at the owner's request (the daily sync normally only uploads `Updates/`). `Dreyson Thunder Dragon.txt` (exported from the Google Doc of the same name, 10 card references) synced from the EDOPro Google Drive folder. The 10 card images (`.png`) in `Dreyson/Thunder Dragon/` are binary files and are pending upload through GitHub's web interface (the GitHub connector only accepts UTF-8 text); they are not in the repository yet.
+- **Berg/** — checked in the same one-time upload: `Berg/Altergeist/` (25 screenshots + `Altergeist - efeitos DuelingBook.txt`), `Berg/Windwitch - OK/Windwitch - efeitos EDOPro.txt` and `Berg/Yang Zing/Yang Zing - efeitos para EDOPro.txt` already match Drive. The 10 screenshots (`.png`) in `Berg/Windwitch - OK/` and the 15 card images (`.jpg`) in `Berg/Yang Zing/` are binary files and remain pending upload through GitHub's web interface; they are not in the repository yet under those paths.
+
 ## v1.3.0 — 2026-12-22
 
 ### Added
