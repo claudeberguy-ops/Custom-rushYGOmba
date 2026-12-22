@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.4.2 — 2026-12-22
+
+### Changed
+
+- **Dreyson/** — folder hierarchy restored at the owner's clarified rule: `Berg/` and `Dreyson/` mirror the Drive folder hierarchy (deck subfolders included), syncing `.txt` files only, no images. `Dreyson Thunder Dragon.txt` is back in `Dreyson/Thunder Dragon/` (content unchanged), reversing the brief flattening in v1.4.1.
+
 ## v1.4.1 — 2026-12-22
 
 ### Changed
