@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.4.4 — 2026-12-22
+
+### Added
+
+- **Dreyson/Gouki/** — added `Dreyson/Gouki/.gitkeep` to preserve the empty `Gouki/` deck folder from Drive (Git does not keep empty folders), so the repository root shows only `Dreyson` instead of the collapsed `Dreyson/Thunder Dragon - OK` path, matching the Drive hierarchy.
+
 ## v1.4.3 — 2026-12-22
 
 ### Changed
