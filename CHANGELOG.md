@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.3.0 — 2026-12-22
+
+### Added
+
+- **Deck Thunder Dragon Rush Custom** (`Updates/deck/Thunder Dragon Rush Custom.ydk`) — new deck synced from the `Updates/` folder of the EDOPro Google Drive folder, with 10 card scripts (codes 198676001–198676010) and `thunder_dragon_custom_rush.lua` in `Updates/expansions/script/`. Its database `Updates/expansions/thunder-dragon-custom-rush.cdb` and 10 card images (`198676001.png`–`198676010.png` in `Updates/expansions/pics/`) are binary files and are pending upload through GitHub's web interface (the GitHub connector only accepts UTF-8 text); they are not in the repository yet.
+
 ## v1.2.0 — 2026-12-20
 
 ### Added
