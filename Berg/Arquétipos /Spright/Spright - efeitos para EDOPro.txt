@@ -1,0 +1,174 @@
+SPRIGHT | EFEITOS CUSTOM PARA EDOPRO (RUSH DUEL)
+12 fichas do arquétipo: 5 monstros, 3 magias, 1 armadilha e 3 fusões.
+
+
+====================================================================
+MAIN DECK / MONSTERS (5)
+====================================================================
+
+01. Spright Blue
+DARK | Level 2 | Thunder / Effect | ATK 1100 / DEF 1000
+
+[REQUIREMENT]
+If this card is Normal or Special Summoned.
+
+[EFFECT]
+Excavate the top 4 cards of your Deck. Add 1 "Spright" monster with a different Attribute than the monsters you control to your hand, then shuffle the remaining cards into the Deck.
+
+--------------------------------------------------------------------
+
+02. Spright Carrot
+FIRE | Level 2 | Thunder / Effect | ATK 1000 / DEF 1900
+
+
+[REQUIREMENT]
+Send 1 Level 2 monster you control to the GY.
+
+[EFFECT]
+Destroy 1 Spell/Trap Card on your opponent’s field.
+
+--------------------------------------------------------------------
+
+03. Spright Jet
+DARK | Level 2 | Thunder / Effect | ATK 1300 / DEF 700
+
+
+[REQUIREMENT]
+During your Main Phase that you Special Summoned this card.
+
+[EFFECT]
+You can add 1 "Spright" Spell/Trap from your GY to your hand.
+
+--------------------------------------------------------------------
+
+04. Spright Pixies
+DARK | Level 2 | Thunder / Effect | ATK 1400 / DEF 1400
+
+
+[REQUIREMENT]
+During a turn you have not activated "Spright Pixies".
+
+[EFFECT]
+Send this card from your field to the GY. 1 Level 2 "Spright" monster you control gains ATK/DEF equal to the opponent's monster's ATK, until the end of this turn.
+
+--------------------------------------------------------------------
+
+05. Spright Red
+FIRE | Level 2 | Thunder / Effect | ATK 1200 / DEF 1500
+
+
+[REQUIREMENT]
+Send 1 other "Spright" monster you control to the GY.
+
+[EFFECT]
+Destroy 1 Effect Monster your opponent control.
+
+--------------------------------------------------------------------
+
+
+====================================================================
+MAIN DECK / SPELLS (3)
+====================================================================
+
+06. Spright Starter
+Normal Spell
+
+
+[REQUIREMENT]
+None.
+
+[EFFECT]
+Special Summon 1 "Spright" monster from your GY. Then, you lose LP equal to its original ATK that monster.
+
+--------------------------------------------------------------------
+
+07. Spright Gamma Burst
+Normal Spell
+
+
+[REQUIREMENT]
+None..
+
+[EFFECT]
+All "Spright" monsters currently on the field gain 1400 ATK/DEF until the end of this turn.
+
+--------------------------------------------------------------------
+
+08. Spright Smashers (Springans / Therion)
+Normal Spell
+
+
+[REQUIREMENT]
+Place 1 "Springans", "Therion" or "Spright" card from your hand on bottom Deck.
+
+[EFFECT]
+Place 1 Level 2 monster you control on bottom your Deck and 1 card your opponent controls on bottom it Deck or Special Summon 1 "Springans" or "Therion" monster from your GY.
+
+--------------------------------------------------------------------
+
+
+====================================================================
+MAIN DECK / TRAPS (1)
+====================================================================
+
+09. Spright Double Cross
+Normal Trap
+
+
+[REQUIREMENT]
+When your opponent Normal or Special Summon a monster, while you control 1 "Spright" Fusion Monster.
+
+[EFFECT]
+Take control of 1 face-up Level 8 or lower monster on your opponent's field that is not in Maximum Mode until the End Phase (when control of that monster is returned, if there is no Monster Zone to return to, send it to the GY).
+
+--------------------------------------------------------------------
+
+
+====================================================================
+EXTRA DECK / FUSIONS (3)
+====================================================================
+
+10. Gigantic Spright
+DARK | Level 2 | Thunder / Fusion / Effect | ATK 1600 / DEF 1600
+
+
+2 Level 2 "Spright"monsters
+You can Contact Fusion this card.
+
+[REQUIREMENT]
+None.
+
+[CONTINUOUS EFFECT]
+This card’s original ATK becomes double during your turn.
+
+--------------------------------------------------------------------
+
+11. Spright Sprind
+FIRE | Level 2 | Thunder / Fusion / Effect | ATK 1400 / DEF 1200
+
+
+2 Level 2 "Spright"monsters
+You can Contact Fusion this card.
+
+[REQUIREMENT]
+During your Main Phase that yor Fusion Summoned this card.
+
+[EFFECT]
+You can send 1 face-up Level 2 monster you control to the GY. Then, choose 1 monster on the field, return it to the hand.
+
+--------------------------------------------------------------------
+
+12. Spright Elf
+FIRE | Level 2 | Thunder / Fusion / Effect | ATK 1400 / DEF 1100
+
+
+2 LEVEL 2 monsters
+You can Contact Fusion this card.
+
+[REQUIREMENT]
+None.
+
+[EFFECT]
+Choose 1 Level 2 monster in your GY and Special Summon. If your opponent controls a monster, you can choose 2 monster instead, Special Summon it.
+
+--------------------------------------------------------------------

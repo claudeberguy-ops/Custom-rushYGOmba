@@ -4,6 +4,17 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.5.0 — 2026-12-23
+
+### Added
+
+- **Deck Spright (material novo)** — `Berg/Arquétipos /Spright/Spright - efeitos para EDOPro.txt` (exported from the Google Doc of the same name) synced from the EDOPro Google Drive folder, `.txt` only as per the `Dreyson/`/`Berg/` rule; no images were uploaded. No `.ydk`, `.cdb` or scripts for Spright were in Drive in this sync.
+- **Berg/Cartas avulsas ()/** — added `Berg/Cartas avulsas ()/.gitkeep` to preserve this empty folder from Drive (Git does not keep empty folders), matching the Drive hierarchy.
+
+### Changed
+
+- **Berg/ reorganized in Drive** — the Altergeist, Windwitch and Yang Zing deck folders were moved in Drive under `Berg/Arquétipos ` (trailing space in the Drive folder name), so their `.txt` files were synced under the new paths, content unchanged: `Berg/Arquétipos /Altergeist - /Altergeist - efeitos DuelingBook.txt`, `Berg/Arquétipos /Windwitch - OK/Windwitch - efeitos EDOPro.txt` and `Berg/Arquétipos /Yang Zing/Yang Zing - efeitos para EDOPro.txt`. The old `Berg/Altergeist - /`, `Berg/Windwitch - OK/` and `Berg/Yang Zing/` folders were kept in the repository (nothing deleted). `Updates/` and `Dreyson/` had no changes in this sync; the Thunder Dragon binaries in `Updates/` remain pending manual web upload.
+
 ## v1.4.4 — 2026-12-22
 
 ### Added
