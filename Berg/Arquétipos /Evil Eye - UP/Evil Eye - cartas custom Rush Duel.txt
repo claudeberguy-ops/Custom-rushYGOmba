@@ -1,0 +1,202 @@
+EVIL EYE | EFEITOS CUSTOM PARA EDOPRO (RUSH DUEL)
+
+
+
+====================================================================
+MAIN DECK / MONSTERS (5)
+====================================================================
+
+01. Basilius, Familiar of the Evil Eye
+DARK | Level 3 | Fiend / Effect | ATK 400 / DEF 1000
+
+[REQUIREMENT]
+During the Main Phase in which this card was Normal or Special Summoned.
+[EFFECT]
+Place 1 "Evil Eye" Equip Spell from your GY on top of your Deck.
+
+--------------------------------------------------------------------
+
+02. Basiltrice, Familiar of the Evil Eye
+DARK | Level 3 | Fiend / Effect | ATK 1000 / DEF 1500
+
+[REQUIREMENT]
+During your Main Phase, in the turn this card was Normal or Special Summoned.
+[EFFECT]
+Fusion Summon 1 "Evil Eye" monster from your Extra Deck by sending face-up monsters from your field and/or cards from your hand to the GY as material, including this card.
+
+--------------------------------------------------------------------
+
+03. Catoblepas, Familiar of the Evil Eye
+DARK | Level 3 | Fiend / Effect | ATK 600 / DEF 1500
+
+[REQUIREMENT]
+None.
+[CONTINUOUS EFFECT]
+Face-up "Evil Eye" Spells/Traps you control cannot be destroyed by your opponent's card effects.
+
+--------------------------------------------------------------------
+
+04. Medusa, Watcher of the Evil Eye
+DARK | Level 4 | Fiend / Effect | ATK 1400 / DEF 1500
+
+[REQUIREMENT]
+Pay 500 LP.
+[EFFECT]
+Add 1 "Evil Eye" monster with a different name than this card from your Graveyard to your hand.
+
+--------------------------------------------------------------------
+
+05. Serziel, Watcher of the Evil Eye
+DARK | Level 4 | Fiend / Effect | ATK 1500 / DEF 1400
+
+[REQUIREMENT]
+Pay 500 LP.
+[EFFECT]
+Excavate the top 4 cards of your Deck. You can add 1 excavated "Evil Eye" Equip Spell to your hand. Shuffle the other cards back into the Deck.
+
+--------------------------------------------------------------------
+
+====================================================================
+MAIN DECK / SPELLS (8)
+====================================================================
+
+06. Evil Eye Awakening
+Normal Spell
+
+[REQUIREMENT]
+Send 1 face-up monster you control to the GY.
+[EFFECT]
+Special Summon 1 "Evil Eye" monster from your GY.
+
+--------------------------------------------------------------------
+
+07. Evil Eye Confrontation
+Normal Spell
+
+[REQUIREMENT]
+If you control a face-up "Evil Eye" monster.
+[EFFECT]
+Destroy 1 Spell/Trap your opponent controls. If you control "Evil Eye of Selene", you can destroy 1 additional Spell/Trap on the field.
+
+--------------------------------------------------------------------
+
+08. Evil Eye Domain - Pareidolia
+Field Spell
+
+[REQUIREMENT]
+If you control face-up "Evil Eye of Selene".
+[EFFECT]
+Any battle damage you take is also inflicted to your opponent.
+
+--------------------------------------------------------------------
+
+09. Evil Eye of Gorgoneio
+Equip Spell
+
+This face-up card on the field is also treated as "Evil Eye of Selene".
+[REQUIREMENT]
+Must be equipped to an "Evil Eye" monster.
+[CONTINUOUS EFFECT]
+If your Life Points are lower than your opponent's, the equipped monster gains ATK equal to the difference.
+
+--------------------------------------------------------------------
+
+10. Evil Eye of Selene
+Equip Spell
+
+[REQUIREMENT]
+Must be equipped to an "Evil Eye" monster.
+[CONTINUOUS EFFECT]
+The equipped monster gains 500 ATK/DEF. The first time the equipped monster would be destroyed by battle or card effect, it is not destroyed.
+
+--------------------------------------------------------------------
+
+11. Evil Eye Reemergence
+Normal Spell
+
+[REQUIREMENT]
+If your opponent controls monster(s).
+[EFFECT]
+Special Summon a Level 3 "Evil Eye" monster from your Graveyard. If you control "Evil Eye of Selene", Special Summon until 2 monster(s) Level 3.
+
+--------------------------------------------------------------------
+
+12. Evil Eye Repose
+Continuous Spell
+
+[REQUIREMENT]
+Place 1 "Evil Eye" card from your Graveyard on the bottom of your Deck.
+[EFFECT]
+Draw 1 card. Then, if you drew an "Evil Eye" Equip Spell, reveal it and draw 1 more card.
+
+--------------------------------------------------------------------
+
+13. Evil Eyes Unleashed
+Normal Spell
+
+[REQUIREMENT]
+Pay 500 LP.
+[EFFECT]
+Send the top 2 cards of your Deck to the GY. Then, add 1 "Evil Eye" Equip Spell from your GY to your hand.
+
+--------------------------------------------------------------------
+
+====================================================================
+MAIN DECK / TRAPS (3)
+====================================================================
+
+14. Evil Eye Defeat
+Normal Trap
+
+[REQUIREMENT]
+When your opponent Normal or Special Summons 1 monster, while you control an "Evil Eye" monster equipped with an "Evil Eye" Spell.
+[EFFECT]
+Return 1 monster on your opponent's field to their hand.
+
+--------------------------------------------------------------------
+
+15. Evil Eye Mesmerism
+Normal Trap
+
+[REQUIREMENT]
+When your opponent Special Summons 1 monster, send 1 face-up "Evil Eye" monster you control to the GY.
+[EFFECT]
+Take control of the Special Summoned monster until the end of this turn.
+
+--------------------------------------------------------------------
+
+16. Evil Eye Retribution
+Normal Trap
+
+[REQUIREMENT]
+When your opponent Normal or Special Summons 1 Effect Monster, send 1 face-up "Evil Eye" monster you control to the GY.
+[EFFECT]
+Destroy that monster.
+
+--------------------------------------------------------------------
+
+====================================================================
+EXTRA DECK / FUSION MONSTERS (2)
+====================================================================
+
+17. Gorgon, Empress of the Evil Eyed
+DARK | Level 6 | Fiend / Fusion / Effect | ATK 1900 / DEF 1200
+
+Materials: 2 "Evil Eye" monsters with different names.
+[REQUIREMENT]
+If this card is equipped with an Equip Spell.
+[CONTINUOUS EFFECT]
+This card gains 100 ATK for each "Evil Eye" monster in your Graveyard.
+
+--------------------------------------------------------------------
+
+18. Zerrziel, Ruler of the Evil Eyed
+DARK | Level 9 | Fiend / Fusion / Effect | ATK 2600 / DEF 2000
+
+Materials: 3 "Evil Eye" monsters.
+[REQUIREMENT]
+Place 1 "Evil Eye" Equip Spell from your Graveyard in your Spell & Trap Zone.
+[EFFECT]
+This turn, this card can attack twice on monsters.
+
+--------------------------------------------------------------------

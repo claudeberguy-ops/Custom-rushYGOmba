@@ -4,6 +4,16 @@ All notable changes to this project are recorded here. Every time a new deck or 
 
 Version numbers: `v1.0.0` is the first release. New decks and new AI bots bump the minor version (`v1.1.0`, `v1.2.0`, ...). Small fixes bump the patch version (`v1.0.1`, `v1.0.2`, ...).
 
+## v1.6.0 — 2026-12-26
+
+### Added
+
+- **Deck Evil Eye (material novo)** — `Berg/Arquétipos /Evil Eye - UP/Evil Eye - cartas custom Rush Duel.txt` (exported from the Google Doc of the same name) synced from the EDOPro Google Drive folder, `.txt` only as per the `Dreyson/`/`Berg/` rule; no images were uploaded. No `.ydk`, `.cdb` or scripts for Evil Eye were in Drive in this sync.
+
+### Changed
+
+- **Berg/Arquétipos /Yang Zing renamed in Drive** — the deck folder was renamed to `Yang Zing -UP` in Drive, so its `.txt` was synced under the new path, content unchanged: `Berg/Arquétipos /Yang Zing -UP/Yang Zing - efeitos para EDOPro.txt`. The old `Berg/Arquétipos /Yang Zing/` folder was kept in the repository (nothing deleted). `Updates/` and `Dreyson/` had no changes in this sync; the Thunder Dragon binaries in `Updates/` remain pending manual web upload.
+
 ## v1.5.0 — 2026-12-23
 
 ### Added
